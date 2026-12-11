@@ -1,9 +1,6 @@
-# fastapi_project_skeleton/src/models.py
+# fastapi_project_skeleton/src/posts/models.py
 
-"""
-Пример модели — шаблон для своих таблиц. Можно удалить и завести реальные
-модели по такому же образцу (или разложить по модулям, когда таблиц станет много).
-"""
+"""Модель БД для домена posts. Это то, что хранится в таблице — не то, что отдаётся клиенту (см. schemas.py)."""
 
 from datetime import datetime
 
@@ -13,8 +10,8 @@ from sqlalchemy.orm import Mapped, mapped_column
 from src.database import Base
 
 
-class Example(Base):
-    __tablename__ = "examples"
+class Post(Base):
+    __tablename__ = "posts"
 
     id: Mapped[int] = mapped_column(primary_key=True)
     title: Mapped[str] = mapped_column(nullable=False)

@@ -1,4 +1,4 @@
-# fastapi_project_skeleton/src/routers/posts_router.py
+# fastapi_project_skeleton/src/routers/router.py
 
 """Роуты домена posts — шаблон для любого другого домена: скопировать папку, переименовать."""
 

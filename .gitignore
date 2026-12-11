@@ -193,3 +193,7 @@ celerybeat.pid
 !.env.example
 !.env.sample
 staticfiles/
+.chainlit/
+**/trace.jsonl
+python/bots/discord_bot/bot/discord_db
+python/ai/llm_langchain_portfolio/chainlit.md
