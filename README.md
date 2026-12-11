@@ -1,3 +1,5 @@
+**English** | [Русский](README_RUS.md) | [Українська](README_UKR.md)
+
 # educationalProjects
 
 Study projects and exercises in C, C++ and Python. Practical and client work lives in [tasks](https://github.com/Shrekulka/tasks); the author profile is [Shrekulka](https://github.com/Shrekulka).
@@ -38,7 +40,7 @@ Study projects and exercises in C, C++ and Python. Practical and client work liv
 
 | Folder | Contents |
 | --- | --- |
-| [ai](python/ai) | Image generation with the OpenAI API with JSON logging; a web crawler that summarizes pages with OpenAI and exports Google Ads CSV |
+| [ai](python/ai) | Image generation with the OpenAI API with JSON logging; a web crawler that summarizes pages with OpenAI and exports Google Ads CSV; **[llm_langchain_portfolio](python/ai/llm_langchain_portfolio)** — 10 modules comparing raw implementation vs LangChain/LangGraph (LCEL, agents, RAG, MCP) |
 | [api](python/api) | Hunter.io e-mail verification (client and an interactive version with SQLite history), OAuth flow for Artsy.net, a terminal explorer for numbersapi.com |
 | [ip](python/ip) | IP lookup through ip-api.com with an interactive Folium map |
 
@@ -89,7 +91,8 @@ Study projects and exercises in C, C++ and Python. Practical and client work liv
 | [pyplot_graphics](python/pyplot_graphics) | Matplotlib plots |
 | [crypto_world](python/crypto_world) | Inter-exchange arbitrage bot (FastAPI, aiogram, CCXT), YoBit trading bot (Docker, SQLAlchemy, Alembic) |
 | [class](python/class) | OOP exercises: inheritance checks, piggy bank, multi-currency wallet, polymorphism, custom iterators and list classes, logging mixin |
+| [console_utilities](python/console_utilities) | **Moved from tasks:** `guess_the_card_game` (console card guessing), `human_body_mass_index` (BMI calculator), `numeric_data_file_analyzer` (statistics for large files) |
 
 ## Status
 
-Some folders still have no README of their own. The list is tracked in an issue (link to be added).
+Some folders still have no README of their own. The list is tracked in an [issue](https://github.com/Shrekulka/educationalProjects/issues/1).
