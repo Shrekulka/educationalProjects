@@ -9,6 +9,7 @@
 - [C: системное и сетевое программирование](#c-системное-и-сетевое-программирование)
 - [C++: алгоритмы и объектно-ориентированное программирование](#c-алгоритмы-и-объектно-ориентированное-программирование)
 - [Python](#python)
+- [Статус](#статус)  
 
 ## C: системное и сетевое программирование
 
@@ -90,8 +91,8 @@
 | [video_generation](python/video_generation) | Генерация Reels/Shorts с помощью moviepy и YAML-конфига |
 | [pyplot_graphics](python/pyplot_graphics) | Графики Matplotlib |
 | [crypto_world](python/crypto_world) | Бот межбиржевого арбитража (FastAPI, aiogram, CCXT), торговый бот YoBit (Docker, SQLAlchemy, Alembic) |
-| [class](python/class) | Упражнения по ООП: проверки наследования, копилка, мультивалютный кошелек, полиморфизм, кастомные итераторы и классы списков, миксин логирования |
-| [console_utilities](python/console_utilities) | **Перенесено из tasks:** `guess_the_card_game` (консольная игра на угадывание карт), `human_body_mass_index` (калькулятор ИМТ), `numeric_data_file_analyzer` (статистика для больших файлов) |
+| [class](python/class) | Упражнения по ООП: проверки наследования, копилка, мультивалютный кошелёк, полиморфизм, кастомные итераторы и классы списков, миксин логирования |
+| [console_utilities](python/console_utilities) | Небольшие консольные программы: `guess_the_card_game` (консольная игра на угадывание карт), `human_body_mass_index` (калькулятор ИМТ), `numeric_data_file_analyzer` (статистика для больших файлов) |
 
 ## Статус
 

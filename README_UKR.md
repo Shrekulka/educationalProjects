@@ -9,6 +9,7 @@
 - [C: системне та мережеве програмування](#c-системне-та-мережеве-програмування)
 - [C++: алгоритми та об'єктно-орієнтоване програмування](#c-алгоритми-та-обєктно-орієнтоване-програмування)
 - [Python](#python)
+- [Статус](#статус)
 
 ## C: системне та мережеве програмування
 
@@ -91,7 +92,7 @@
 | [pyplot_graphics](python/pyplot_graphics) | Графіки Matplotlib |
 | [crypto_world](python/crypto_world) | Бот міжбіржового арбітражу (FastAPI, aiogram, CCXT), торговий бот YoBit (Docker, SQLAlchemy, Alembic) |
 | [class](python/class) | Вправи з ООП: перевірки успадкування, скарбничка, мультивалютний гаманець, поліморфізм, кастомні ітератори та класи списків, міксин логування |
-| [console_utilities](python/console_utilities) | **Перенесено з tasks:** `guess_the_card_game` (консольна гра на вгадування карт), `human_body_mass_index` (калькулятор ІМТ), `numeric_data_file_analyzer` (статистика для великих файлів) |
+| [console_utilities](python/console_utilities) | Невеликі консольні програми: `guess_the_card_game` (консольна гра на вгадування карт), `human_body_mass_index` (калькулятор ІМТ), `numeric_data_file_analyzer` (статистика для великих файлів) |
 
 ## Статус
 

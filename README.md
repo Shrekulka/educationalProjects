@@ -9,6 +9,7 @@ Study projects and exercises in C, C++ and Python. Practical and client work liv
 - [C: systems and network programming](#c-systems-and-network-programming)
 - [C++: algorithms and object-oriented programming](#c-algorithms-and-object-oriented-programming)
 - [Python](#python)
+- [Status](#status)
 
 ## C: systems and network programming
 
@@ -91,7 +92,7 @@ Study projects and exercises in C, C++ and Python. Practical and client work liv
 | [pyplot_graphics](python/pyplot_graphics) | Matplotlib plots |
 | [crypto_world](python/crypto_world) | Inter-exchange arbitrage bot (FastAPI, aiogram, CCXT), YoBit trading bot (Docker, SQLAlchemy, Alembic) |
 | [class](python/class) | OOP exercises: inheritance checks, piggy bank, multi-currency wallet, polymorphism, custom iterators and list classes, logging mixin |
-| [console_utilities](python/console_utilities) | **Moved from tasks:** `guess_the_card_game` (console card guessing), `human_body_mass_index` (BMI calculator), `numeric_data_file_analyzer` (statistics for large files) |
+| [console_utilities](python/console_utilities) | Small command-line programs: `guess_the_card_game` (console card guessing), `human_body_mass_index` (BMI calculator), `numeric_data_file_analyzer` (statistics for large files) |
 
 ## Status
 
